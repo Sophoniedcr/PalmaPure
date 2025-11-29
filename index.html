@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PalmaPure — Huile de palme rouge premium</title>
+  <meta name="description" content="PalmaPure, huile de palme rouge premium inspirée des traditions culinaires d’Afrique Centrale et de l’Ouest." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header aria-label="Barre de navigation principale">
+    <div class="container nav">
+      <div class="brand">
+        <!-- Logo minimal PalmaPure -->
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="palma" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff3b2f"/>
+              <stop offset="1" stop-color="#ffa012"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="28" fill="url(#palma)" opacity="0.18"/>
+          <path d="M32 44c9-6 12-16 4-26-2 7-5 10-8 11 3-8 0-14-6-17 2 6 1 10-1 13-3-3-7-4-12-3 10 6 13 15 11 22 3-2 7-2 12 0Z" fill="url(#palma)"/>
+        </svg>
+        <div class="brand-title" aria-label="PalmaPure">PalmaPure</div>
+      </div>
+
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="#hero">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#products">Produits</a>
+        <a href="#recipes">Recettes</a>
+        <a href="#testimonials">Témoignages</a>
+        <a href="#culture">Cuisine & partage</a>
+      </nav>
+
+      <div class="cta">
+        <a class="btn" href="#products" aria-label="Commander PalmaPure">Commander</a>
+        <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="container">
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Navigation mobile">
+        <a href="#hero">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#products">Produits</a>
+        <a href="#recipes">Recettes</a>
+        <a href="#testimonials">Témoignages</a>
+        <a href="#culture">Cuisine & partage</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Huile de palme rouge premium pour le goût authentique de la cuisine africaine</h1>
+        <p>PalmaPure célèbre la tradition culinaire d’Afrique Centrale et de l’Ouest. Une huile rouge riche, savoureuse, et naturellement colorée — pensée pour vos plats familiaux et gastronomiques.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">Acheter maintenant</a>
+          <a class="btn btn-outline" href="#about">Découvrir l’histoire</a>
+        </div>
+
+        <!-- Slider -->
+        <div class="slider" aria-label="Carrousel de visuels PalmaPure">
+          <div class="slides" id="slides" role="region" aria-roledescription="carousel" aria-label="Visuels de marque">
+            <!-- Remplacez par vos images -->
+            <div class="slide" aria-label="Plantation">
+              <img loading="lazy" src="img/slider-5.png" alt="Plantation & naturalité">
+              <div class="slide-caption">Plantation & naturalité</div>
+            </div>
+            <div class="slide" aria-label="Cuisine africaine">
+              <img loading="lazy" src="img/slider-3.png" alt="Cuisine & savoir-faire">
+              <div class="slide-caption">Cuisine & savoir-faire</div>
+            </div>
+            <div class="slide" aria-label="Famille">
+              <img loading="lazy" src="img/slider-2.png" alt="Famille & partage">
+              <div class="slide-caption">Famille & partage</div>
+            </div>
+            <div class="slide" aria-label="Supermarché">
+              <img loading="lazy" src="img/slider-4.png" alt="Rayons & qualité">
+              <div class="slide-caption">Rayons & qualité</div>
+            </div>
+          </div>
+          <div class="slider-controls">
+            <button class="arrow" id="prev" aria-label="Précédent" title="Précédent">‹</button>
+            <div class="dots" id="dots" aria-label="Pagination du carrousel"></div>
+            <button class="arrow" id="next" aria-label="Suivant" title="Suivant">›</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span class="hero-badge">Huile rouge premium</span>
+        <div class="hero-image">
+          <!-- Visuel produit de démonstration -->
+          <img loading="lazy" src="img/photo-2.png" alt="Bouteille PalmaPure et ingrédients africains">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">À propos de PalmaPure</h2>
+      <p class="section-sub">Une marque moderne et authentique, née de la tradition de l’huile de palme rouge et du goût familial transmis de génération en génération.</p>
+
+      <div class="about">
+        <article class="about-card">
+          <h3>Histoire & tradition</h3>
+          <p>PalmaPure valorise l’huile rouge traditionnelle d’Afrique Centrale et de l’Ouest. Notre démarche unit savoir-faire ancestral et exigences modernes de qualité, pour offrir une huile riche en couleur, en goût, et en convivialité.</p>
+          <p>De la sélection des fruits à l’embouteillage, nous privilégions des méthodes respectueuses, une traçabilité claire, et une identité culinaire forte. PalmaPure, c’est la nature en bouteille, la santé dans vos plats.</p>
+
+          <div class="values">
+            <div class="value">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c4-4 6-8 6-11a6 6 0 10-12 0c0 3 2 7 6 11z" stroke="#ff6a00" stroke-width="1.5"/></svg>
+              <div><strong>Nature:</strong><br>Respect des origines, tonalités chaudes et ingrédients authentiques.</div>
+            </div>
+            <div class="value">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 4v6c0 5-4 7-7 8-3-1-7-3-7-8V7l7-4z" stroke="#ff3b2f" stroke-width="1.5"/></svg>
+              <div><strong>Qualité:</strong><br>Contrôles rigoureux, goût constant et embouteillage premium.</div>
+            </div>
+            <div class="value">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7h10M7 12h10M7 17h7" stroke="#ffa012" stroke-width="1.5"/></svg>
+              <div><strong>Tradition:</strong><br>Transmission familiale, recettes conviviales, cuisine vivante.</div>
+            </div>
+          </div>
+        </article>
+
+        <aside class="about-card">
+          <h3>Production de l’huile rouge</h3>
+          <p>Notre huile de palme rouge est issue de fruits soigneusement préparés. Sa couleur intense et son parfum caractéristique accompagnent vos plats — pondou, poisson braisé, fufu — pour un rendu savoureux et authentique.</p>
+          <p>Nous mettons en avant un équilibre harmonieux entre nutrition, goût et respect des pratiques locales, afin de faire rayonner la gastronomie africaine au quotidien.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produits -->
+  <section id="products">
+    <div class="container">
+      <h2 class="section-title">Produits PalmaPure</h2>
+      <p class="section-sub">Des formats adaptés à toutes les cuisines : du quotidien aux grandes tablées.</p>
+
+      <div class="products-grid">
+        <div class="product">
+          <img class="product-img" loading="lazy" src="img/palma-25.png" alt="PalmaPure 250 ml">
+          <div class="product-body">
+            <h3 class="product-title">PalmaPure — 250 ml</h3>
+            <p class="product-desc">Format pratique pour assaisonner et sublimer vos plats du jour, avec la couleur et le goût authentiques.</p>
+            <div class="product-actions">
+              <a class="btn" href="#order">Acheter</a>
+              <a class="btn btn-outline" href="#details">Détails</a>
+            </div>
+          </div>
+        </div>
+        <div class="product">
+          <img class="product-img" loading="lazy" src="img/palma-50.png" alt="PalmaPure 500 ml">
+          <div class="product-body">
+            <h3 class="product-title">PalmaPure — 500 ml</h3>
+            <p class="product-desc">L’équilibre idéal pour la cuisine familiale : saveurs généreuses, textures soyeuses et finition rouge chaleureuse.</p>
+            <div class="product-actions">
+              <a class="btn" href="#order">Acheter</a>
+              <a class="btn btn-outline" href="#details">Détails</a>
+            </div>
+          </div>
+        </div>
+        <div class="product">
+          <img class="product-img" loading="lazy" src="img/slider-1.png" alt="PalmaPure 1 Litre">
+          <div class="product-body">
+            <h3 class="product-title">PalmaPure — 1,5 L</h3>
+            <p class="product-desc">Pour les grandes occasions et les recettes généreuses : une huile rouge premium qui rassemble et fait plaisir.</p>
+            <div class="product-actions">
+              <a class="btn" href="#order">Acheter</a>
+              <a class="btn btn-outline" href="#details">Détails</a>
+            </div>
+          </div>
+        </div>
+        <div class="product">
+          <img class="product-img" loading="lazy" src="img/palma-300.png" alt="PalmaPure 1 Litre">
+          <div class="product-body">
+            <h3 class="product-title">PalmaPure — 3 L</h3>
+            <p class="product-desc">Pour les grandes occasions et les recettes généreuses : une huile rouge premium qui rassemble et fait plaisir.</p>
+            <div class="product-actions">
+              <a class="btn" href="#order">Acheter</a>
+              <a class="btn btn-outline" href="#details">Détails</a>
+            </div>
+          </div>
+        </div>
+        <div class="product">
+          <img class="product-img" loading="lazy" src="img/slider-1.png" alt="PalmaPure 1 Litre">
+          <div class="product-body">
+            <h3 class="product-title">PalmaPure — 5 L</h3>
+            <p class="product-desc">Pour les grandes occasions et les recettes généreuses : une huile rouge premium qui rassemble et fait plaisir.</p>
+            <div class="product-actions">
+              <a class="btn" href="#order">Acheter</a>
+              <a class="btn btn-outline" href="#details">Détails</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recettes -->
+  <section id="recipes">
+    <div class="container">
+      <h2 class="section-title">Recettes africaines</h2>
+      <p class="section-sub">Des idées gourmandes pour cuisiner avec PalmaPure : pondou, poisson braisé, fufu…</p>
+
+      <div class="recipes-grid">
+        <article class="recipe">
+          <img class="recipe-img" loading="lazy" src="img/slider-3.png" alt="Pondou aux feuilles de manioc">
+          <div class="recipe-body">
+            <h3 class="recipe-title">Pondou traditionnel</h3>
+            <p class="recipe-desc">Feuilles de manioc mijotées, parfumées à l’huile rouge PalmaPure pour une texture fondante et un goût authentique.</p>
+          </div>
+        </article>
+        <article class="recipe">
+          <img class="recipe-img" loading="lazy" src="img/slider-4.png" alt="Poisson braisé">
+          <div class="recipe-body">
+            <h3 class="recipe-title">Poisson braisé</h3>
+            <p class="recipe-desc">Marinade généreuse, braisage délicat et finition à l’huile rouge pour une couleur appétissante et un goût profond.</p>
+          </div>
+        </article>
+        <article class="recipe">
+          <img class="recipe-img" loading="lazy" src="img/slider-2.png" alt="Fufu et sauce rouge">
+          <div class="recipe-body">
+            <h3 class="recipe-title">Fufu & sauce rouge</h3>
+            <p class="recipe-desc">Texture soyeuse et sauce riche, relevée par PalmaPure pour une assiette conviviale et colorée.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Témoignages -->
+  <section id="testimonials">
+    <div class="container">
+      <h2 class="section-title">Témoignages</h2>
+      <p class="section-sub">Ils ont adopté PalmaPure dans leur cuisine quotidienne.</p>
+
+      <div class="testimonials">
+        <div class="testimonial">
+          <div class="testimonial-head">
+            <img class="avatar" loading="lazy" src="img/testmonial-1.jpeg" alt="Client satisfait">
+            <div><strong>Clarisse</strong><br><span class="stars">★★★★★</span></div>
+          </div>
+          <p>La meilleure huile rouge pour mon pondou. Couleur intense, goût parfait et belle présentation de la bouteille.</p>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-head">
+            <img class="avatar" loading="lazy" src="img/testmonial-3.jpeg" alt="Chef cuisinier">
+            <div><strong>Chef Alain</strong><br><span class="stars">★★★★★</span></div>
+          </div>
+          <p>En restaurant, la constance est clé. PalmaPure m’offre un rendu fiable et une signature visuelle chaleureuse.</p>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-head">
+            <img class="avatar" loading="lazy" src="img/testmonial-2.jpeg" alt="Famille congolaise">
+            <div><strong>Famille K.</strong><br><span class="stars">★★★★☆</span></div>
+          </div>
+          <p>On cuisine ensemble et on partage. PalmaPure accompagne nos repas de famille depuis plusieurs mois.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cuisine africaine & partage -->
+  <section id="culture">
+    <div class="container">
+      <h2 class="section-title">Cuisine africaine & partage</h2>
+      <p class="section-sub">Une grande image pour raconter la convivialité, la transmission et la joie de cuisiner ensemble.</p>
+
+      <div class="immersive" role="img" aria-label="Repas familial africain, ambiance chaleureuse">
+        <div class="immersive-content">
+          <div class="immersive-card">
+            <h3>La transmission culinaire</h3>
+            <p>Au cœur des foyers, l’huile rouge PalmaPure réunit les générations. Un geste simple, une couleur qui rassemble, un goût qui reste en mémoire. Cuisiner, transmettre, partager — c’est l’esprit PalmaPure.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-title">PalmaPure</div>
+        <p>La nature en bouteille, la santé dans vos plats. Huile de palme rouge premium pour la cuisine africaine.</p>
+        <div class="social" aria-label="Réseaux sociaux">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M14 8h3V5h-3c-2 0-3 1-3 3v2H9v3h2v6h3v-6h3l1-3h-4V8c0-.6.4-1 1-1Z" stroke="#b21e00" stroke-width="1.5"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#ff6a00" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="#ff6a00" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="#ff6a00"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M15 4v8a4 4 0 11-3-3" stroke="#ffa012" stroke-width="1.5"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-title">Navigation</div>
+        <div class="footer-links">
+          <a href="#hero">Accueil</a>
+          <a href="#about">À propos</a>
+          <a href="#products">Produits</a>
+          <a href="#recipes">Recettes</a>
+          <a href="#testimonials">Témoignages</a>
+          <a href="#culture">Cuisine & partage</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-title">Contact</div>
+        <div class="footer-links">
+          <span>Kinshasa, RDC</span>
+          <a href="mailto:contact@palmapure.com">contact@palmapure.com</a>
+          <a href="#legal">Mentions légales</a>
+        </div>
+      </div>
+    </div>
+    <div class="container legal">© PalmaPure — Tous droits réservés. Marques et visuels à titre illustratif.</div>
+  </footer>
+
+  <script src="script/scripts.js"></script>
+</body>
+</html>
